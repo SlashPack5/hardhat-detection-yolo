@@ -1,0 +1,5 @@
+train: yolo_hard_hat/images/train
+val: yolo_hard_hat/images/val
+
+nc: 3
+names: ["head", "helmet", "person"]
